@@ -1,0 +1,35 @@
+# These must exactly match the world names loaded by Paper/Multiverse.
+worlds:
+  mushroom: mushroom_world
+  plains: plains_world
+  desert: desert_world
+  end: end_world
+  badlands: badlands_world
+
+# Search radius from the configured world's spawn, in blocks.
+min-radius: 500
+max-radius: 5000
+
+# Maximum candidate locations checked for one player before the request fails.
+max-attempts-per-player: 1000
+
+# Each destination has its own queue. The queue worker checks one candidate
+# for the first player in each non-empty queue every configured number of ticks.
+queue:
+  ticks-between-attempts: 1
+
+gui:
+  title: '&8✦ &6Biome RTP &8✦'
+
+messages:
+  prefix: '&8[&6BiomeRTP&8] '
+  searching: '&eSearching for a safe &6%type%&e location...'
+  queued: '&aAdded to the &f%type% &aqueue. Position: &f%position%'
+  teleported: '&aTeleported to the &6%type%&a destination!'
+  failed: '&cNo safe location found. Check the world, biome and radius settings.'
+  left: '&eYou left your RTP queue.'
+  not-queued: '&cYou are not in an RTP queue.'
+  queue-position: '&aYour %type% queue position: &f%position%'
+  no-world: '&cThe configured world for &f%type% &cis not loaded.'
+  reload: '&aConfiguration reloaded.'
+  usage: '&eUsage: /rtp <mushroom|plains|desert|end|badlands>'

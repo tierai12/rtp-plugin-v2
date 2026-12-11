@@ -1,0 +1,23 @@
+name: BiomeRTP
+version: 1.1.1
+main: com.biomertp.BiomeRTP
+api-version: '1.21'
+author: ServerOwner
+description: Biome-based random teleport with GUI and independent destination queues.
+softdepend: [Multiverse-Core]
+commands:
+  rtp:
+    description: Open the BiomeRTP menu or join a destination queue.
+    usage: /rtp [mushroom|plains|desert|end|badlands|reload]
+    permission: biomertp.use
+  rtpqueue:
+    description: Join, leave, or check an RTP destination queue.
+    usage: /rtpqueue <mushroom|plains|desert|end|badlands|leave|status>
+    permission: biomertp.use
+permissions:
+  biomertp.use:
+    description: Use BiomeRTP commands and menu.
+    default: true
+  biomertp.admin:
+    description: Reload BiomeRTP configuration.
+    default: op
